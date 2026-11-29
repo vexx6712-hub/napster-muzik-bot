@@ -1,0 +1,5 @@
+pyTelegramBotAPI>=4.23.0
+yt-dlp>=2025.1.15
+requests>=2.31.0
+PySocks>=1.7.1
+python-dotenv>=1.0.1

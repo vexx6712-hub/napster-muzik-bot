@@ -1,0 +1,30 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+cookies.txt
+
+# Databases & Runtime Data
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.log
+*.bak
+reklam_gruplari.json
+*url.txt
+
+# Dependencies & Build Outputs
+node_modules/
+.next/
+dist/
+build/
+__pycache__/
+*.pyc
+venv/
+.venv/
+downloads/
+cache/
+backups/
+logs/
